@@ -48,7 +48,7 @@ See [PROJECT_PLAN.md](docs/PROJECT_PLAN.md) for development phases, task assignm
 1. Phrommin Gatwatananitiporn — VGA & Display
 2. Phudit Wongviriyasit — Game UI & Keyboard
 3. Manatsanan Jongjeerangsub — Game FSM, Timer & Verification
-4. Tanakorn Nuchjareeporn — Snake Logic & GitHub Management
+4. Tanakorn Nuchjareeporn — Snake Logic & Debugging
 5. Prapavarin Prasittiarpa — System Integration & Hardware Testing
 
 ## References
