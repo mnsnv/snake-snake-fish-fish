@@ -1,0 +1,24 @@
+# Vivado generated files
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.gen/
+
+# Vivado logs and temporary files
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Local workspace settings
+.vscode/
