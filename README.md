@@ -45,17 +45,16 @@ See [PROJECT_PLAN.md](docs/PROJECT_PLAN.md) for development phases, task assignm
 
 ## Team Members
 
-1. Phrommin Gatwatananitiporn — VGA & Display
-2. Phudit Wongviriyasit — Game UI & Keyboard
-3. Manatsanan Jongjeerangsub — Game FSM, Timer & Verification
-4. Tanakorn Nuchjareeporn — Snake Logic & Debugging
-5. Prapavarin Prasittiarpa — System Integration & Hardware Testing
+1. Phrommin Gatwatananitiporn 68070503442 
+2. Phudit Wongviriyasit 68070503447
+3. Manatsanan Jongjeerangsub 68070503449
+4. Tanakorn Nuchjareeporn 68070503470
+5. Prapavarin Prasittiarpa 68070503474
 
 ## References
 
 - [VHDL Snake](https://github.com/dmitry-kandiner/VHDL-Snake)
 - [Snake Game — Devpost](https://devpost.com/software/snake-game-u3v1aq)
-- [Digilent Nexys A7 Keyboard Demo](https://github.com/Digilent/Nexys-A7-100T-Keyboard)
 
 ## Build Instructions
 
